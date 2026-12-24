@@ -1,0 +1,11 @@
+replay
+out/
+search.txt
+search_eriksson.txt
+__pycache__/
+checker2/chk
+checker2/nodes.txt
+checker2/nodes_quick.txt
+checker2/expected_quick.txt
+checker2/out_w.txt
+checker2/log.txt
