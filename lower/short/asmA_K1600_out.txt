@@ -1,0 +1,2 @@
+pieces 1808  I <= 491323879610 / 1e12
+c >= R - I + tails = 0.642467807490  (exact rational lower bound, floored: 642467807490 / 1e12)

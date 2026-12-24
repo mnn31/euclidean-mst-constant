@@ -39,3 +39,7 @@ You need a C++ compiler and Python 3. `NOTE.md` has the full proof, the list of 
 
 - L. Eriksson, *Two-sided bounds for the planar Euclidean minimum spanning tree constant*, 22 December 2026, [ARR-2026-136SKJ4K1M8V7AMG](https://airr.science/papers/ARR-2026-136SKJ4K1M8V7AMG/).
 - E. N. Gilbert, *Random minimal trees*, J. SIAM 13 (1965), 376 to 387.
+
+## Lower bound (24 Dec 2026)
+
+The folder [`lower/`](lower/) contains a computer-assisted proof of **c >= 0.6427576**, with two separately written programs for the short-range part, the certified C_3 and C_4 tail terms, and an independent replay of Eriksson's 0.64205 lower bound. Not peer reviewed. See [`lower/README.md`](lower/README.md).

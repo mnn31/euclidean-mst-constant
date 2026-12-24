@@ -1,0 +1,7 @@
+I in 0.491323781798854 +/- 2.7338e-13
+c >= R - I + tails(Eriksson) in 0.642467905301146 +/- 2.7338e-13
+certified lower end: 0.642467905301
+
+real	36m34.787s
+user	87m57.250s
+sys	0m0.823s
