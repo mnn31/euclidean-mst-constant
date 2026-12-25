@@ -42,4 +42,4 @@ You need a C++ compiler and Python 3. `NOTE.md` has the full proof, the list of 
 
 ## Lower bound (24 Dec 2026)
 
-The folder [`lower/`](lower/) contains a computer-assisted proof of **c >= 0.6427576**, with two separately written programs for the short-range part, the certified C_3 and C_4 tail terms, and an independent replay of Eriksson's 0.64205 lower bound. Not peer reviewed. See [`lower/README.md`](lower/README.md).
+The folder [`lower/`](lower/) contains a computer-assisted proof of **c >= 0.6433831** (first version c >= 0.6427576), with two separately written programs for the short-range part, the certified C_3 and C_4 tail terms, and an independent replay of Eriksson's 0.64205 lower bound. Not peer reviewed. See [`lower/README.md`](lower/README.md).
