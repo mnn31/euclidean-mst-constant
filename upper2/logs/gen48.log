@@ -1,0 +1,8 @@
+move 8 pairs 22190247305 checks 3060
+move 7 pairs 22190247305 checks 6120
+move 6 pairs 22190247305 checks 9180
+move 5 pairs 22190247305 checks 12240
+move 4 pairs 22190247305 checks 15300
+move 3 pairs 6097534406 checks 16054
+N 48 S 6 XN 96 MOVES 8 t0 1: float W(t0) = 0.840632276  nmax 3463
+wall 866 s

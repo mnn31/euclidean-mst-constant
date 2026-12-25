@@ -2,7 +2,7 @@
 
 Put n independent uniform random points in the unit square and connect them by a minimum spanning tree of length L_n. Then L_n / sqrt(n) converges to a constant c. This repository contains a proof, with its computation, that
 
-**c <= 0.6595027.**
+**c <= 0.6595027**, and with a finer mesh (folder [`upper2/`](upper2/), 25 December 2026) **c <= 0.6573556.**
 
 **Status.** Computer-assisted and not peer reviewed. No one other than the author has replayed it yet.
 
@@ -12,7 +12,8 @@ Author: Manan Gupta, 24 December 2026. Search and verification assisted with Cla
 |---|---|
 | Gilbert (1965) | c <= 1/sqrt(2) = 0.7071... |
 | Eriksson (22 December 2026, preprint) | 0.64205 < c < 0.66387 |
-| this repository | c <= 0.6595027 |
+| this repository, first version | c <= 0.6595027 |
+| this repository, finer mesh ([`upper2/`](upper2/)) | c <= 0.6573556 |
 | simulation, not a proof | c is about 0.647 |
 
 ## The idea
@@ -34,6 +35,10 @@ The search is one fixed list of cell orders (`search.txt.gz`). How it was found 
     sh checker2/run.sh full
 
 You need a C++ compiler and Python 3. `NOTE.md` has the full proof, the list of what is taken from Eriksson's paper, and the open checks.
+
+## Finer mesh (25 Dec 2026)
+
+The folder [`upper2/`](upper2/) runs the same proof with the search on a mesh twice as fine and gives **c <= 0.6573556**. Nothing in the proof changes. Two separately written programs cover all 128 radii and agree to 5e-14 in the search probability at each of them. See [`upper2/README.md`](upper2/README.md).
 
 ## References
 
